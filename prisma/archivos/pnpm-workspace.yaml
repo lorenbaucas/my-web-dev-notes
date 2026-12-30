@@ -1,0 +1,11 @@
+# pnpm bloquea scripts de instalación y skills de las dependencias: aquí se decide.
+allowBuilds:
+  esbuild: true
+# La CLI de Prisma arrastra un tar antiguo; quítalo cuando `pnpm audit` salga limpio sin ello.
+overrides:
+  tar: ^8.0.0
+permissions:
+  "@prisma/orm-postgres":
+    skills: false
+  prisma:
+    skills: false

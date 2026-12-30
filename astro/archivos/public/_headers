@@ -1,0 +1,12 @@
+/*
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Strict-Transport-Security: max-age=31536000
+  Cross-Origin-Opener-Policy: same-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Los nombres llevan un hash del contenido: al cambiar algo cambia la URL.
+/_astro/*
+  Cache-Control: public, max-age=31536000, immutable

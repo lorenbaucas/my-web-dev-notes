@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Astro define --font-poppins; Vite usa el nombre de @fontsource. */
+  --font-sans: var(--font-poppins, "Poppins"), system-ui, sans-serif;
+
+  --color-page: var(--color-zinc-100);
+  --color-card: var(--color-zinc-50);
+  --color-line: var(--color-zinc-300);
+  --color-soft: var(--color-zinc-300);
+  --color-ink: var(--color-zinc-900);
+  --color-mute: var(--color-zinc-600);
+  --color-brand: var(--color-blue-600);
+  --color-brand-hover: var(--color-blue-700);
+  --color-on-brand: #ffffff;
+  --color-brand-fg: var(--color-blue-600);
+}
+
+/* El modo oscuro solo cambia las variables: las clases son las mismas. */
+html.dark {
+  --color-page: var(--color-zinc-900);
+  --color-card: var(--color-zinc-800);
+  --color-line: var(--color-zinc-700);
+  --color-soft: var(--color-zinc-700);
+  --color-ink: var(--color-zinc-100);
+  --color-mute: var(--color-zinc-400);
+  --color-brand-fg: var(--color-blue-400);
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    background: var(--color-page);
+    color: var(--color-ink);
+  }
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}

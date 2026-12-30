@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mi-web",
+  "compatibility_date": "2026-12-01",
+  "preview_urls": false,
+
+  // Web estática: el 404.html más cercano responde a lo que no existe.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+  },
+
+  // Con dominio propio: descomenta y despliega.
+  // "workers_dev": false,
+  // "routes": [{ "pattern": "midominio.com", "custom_domain": true }],
+}
